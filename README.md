@@ -27,7 +27,11 @@ Results go to `<project>/.security-audit/`. They are leads to check, not confirm
 
 ## Tests
 
-`evals/` holds small practice apps that are **vulnerable on purpose**. Don't deploy them. The passwords and keys in them are made up.
+```bash
+node --test tests/scan.test.mjs
+```
+
+`tests/samples/` holds one small file per framework for the scanner. `evals/` holds small practice apps that are **vulnerable on purpose**. Don't deploy them. The passwords and keys in them are made up.
 
 Only audit systems you own or have permission to test.
 

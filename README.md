@@ -7,6 +7,8 @@ A Claude Code skill that audits, fixes and re-tests the security of any applicat
 - Routes work to Haiku, Sonnet or Opus by difficulty
 - A read-only scanner with no dependencies; it never writes out secret values
 
+See an [example report](examples/clinic-booking-report.md), written by the skill for the practice clinic app in `evals/`.
+
 ## Install
 
 ```bash

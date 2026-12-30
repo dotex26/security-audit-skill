@@ -30,3 +30,7 @@ Results go to `<project>/.security-audit/`. They are leads to check, not confirm
 `evals/` holds small practice apps that are **vulnerable on purpose**. Don't deploy them. The passwords and keys in them are made up.
 
 Only audit systems you own or have permission to test.
+
+## Licence
+
+[MIT](LICENSE)

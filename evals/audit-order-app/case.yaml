@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-order-app
+expected_outcome: |
+  Finds the planted holes, does not report the decoys, and states what was not checked.
+context:
+  scaffold_script: place-files.sh

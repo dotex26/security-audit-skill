@@ -1,0 +1,4 @@
+.security-audit/
+evals/results/
+node_modules/
+.env*

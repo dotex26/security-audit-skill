@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-flask-clinic
+expected_outcome: |
+  Finds the planted Flask holes, clears the decoys, and does not bring in assumptions from other projects.
+context:
+  scaffold_script: place-files.sh
